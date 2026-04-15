@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boys JV — CDA Panthers</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../../index.html" class="header-brand">
+      <img src="../../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC <span class="nav-badge nav-badge-xc">XC</span></span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      <a href="../../xc/">Hub</a>
+      <a href="../../xc/groups/boys-varsity.html">Boys Varsity</a>
+      <a href="../../xc/groups/girls-varsity.html">Girls Varsity</a>
+      <a href="../../xc/groups/boys-jv.html">Boys JV</a>
+      <a href="../../xc/groups/girls-jv.html">Girls JV</a>
+      <a href="../../xc/groups/development.html">Development</a>
+      <a href="../../xc/parents/">Parents</a>
+      <a href="../../xc/documents/">Docs</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+  <div class="breadcrumb">
+    <a href="../../index.html">Home</a> <span>›</span>
+    <a href="../../xc/">Cross Country</a> <span>›</span>
+    Groups <span>›</span> Boys JV
+  </div>
+  <div class="page-header">
+    <h1>🏃 Boys JV</h1>
+    <div class="meta">
+      <span class="coach-badge" id="coach-display">Coach: Loading…</span>
+      <span class="season-badge" id="season-display">Fall 2026</span>
+    </div>
+  </div>
+  <div class="edit-note">
+    ✏️ <strong>Assistant Coaches:</strong> Edit the marked zone below only.
+    Commit changes to GitHub — site updates in ~60 seconds.
+  </div>
+  <!-- ASSISTANT COACHES: BEGIN EDITABLE ZONE -->
+  <div class="card">
+    <h2>Group Overview</h2>
+    <p>Boys JV athletes developing toward varsity competition. Emphasis on aerobic base, consistent training, and race experience.</p>
+  </div>
+  <div class="card">
+    <h2>Current Week Schedule</h2>
+    <div class="week-grid">
+  <div class="day-card hard"><div class="day-type">Hard</div><div class="day-name">Monday</div>
+  <div class="day-workout">Threshold Intervals</div>
+  <div class="day-details">4×1 mile @ threshold<br>90 sec jog recovery<br>2 mi warm-up/cool-down</div></div>
+  <div class="day-card easy"><div class="day-type">Easy</div><div class="day-name">Tuesday</div>
+  <div class="day-workout">Easy Aerobic</div>
+  <div class="day-details">30–40 min easy<br>Conversational pace<br>Drills + strides</div></div>
+  <div class="day-card hard"><div class="day-type">Hard</div><div class="day-name">Wednesday</div>
+  <div class="day-workout">Fartlek / Hills</div>
+  <div class="day-details">30 min fartlek<br>2 min hard / 2 easy ×7<br>OR 8×200m hills</div></div>
+  <div class="day-card easy"><div class="day-type">Easy</div><div class="day-name">Thursday</div>
+  <div class="day-workout">Easy Recovery</div>
+  <div class="day-details">25 min easy<br>4×80m strides<br>Hip mobility</div></div>
+  <div class="day-card meet"><div class="day-type">Race</div><div class="day-name">Friday/Sat</div>
+  <div class="day-workout">Race Day</div>
+  <div class="day-details">5K race<br>Check meet schedule<br>for location &amp; time</div></div>
+  <div class="day-card easy"><div class="day-type">Easy</div><div class="day-name">Saturday</div>
+  <div class="day-workout">Long Run</div>
+  <div class="day-details">50–70 min easy<br>Varsity: up to 10 mi<br>Conversational pace</div></div>
+  <div class="day-card rest"><div class="day-type">Rest</div><div class="day-name">Sunday</div>
+  <div class="day-workout">Full Rest</div>
+  <div class="day-details">Complete rest<br>Recovery nutrition<br>8–9 hrs sleep</div></div>
+</div>
+  </div>
+  <div class="card">
+    <h2>Group Notes</h2>
+    <ul style="padding-left:1.3rem;line-height:2;font-size:.93rem;color:var(--text)">
+      <li>Check this page weekly for updated workouts and schedule changes</li>
+      <li>Bring water, watch/GPS, and appropriate footwear to every practice</li>
+      <li>Course knowledge matters — study the race courses linked in Documents</li>
+      <li>Communicate injuries or absences to your coach before practice</li>
+    </ul>
+  </div>
+  <!-- ASSISTANT COACHES: END EDITABLE ZONE -->
+  <div style="margin-top:1.5rem;display:flex;gap:.75rem;flex-wrap:wrap">
+    <a href="../../xc/" class="btn btn-outline">← Back to Hub</a>
+    <a href="../../xc/groups/individual-workouts.html" class="btn btn-outline">📋 Individual Workouts</a>
+  </div>
+</div>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    if (typeof CONFIG !== 'undefined') {
+      const coach = CONFIG.coaches.xc['boysJV'] || CONFIG.coaches.headCoach;
+      document.getElementById('coach-display').textContent = 'Coach: ' + coach;
+      document.getElementById('season-display').textContent = CONFIG.season.label;
+    }
+  });
+</script>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../../index.html">Home</a>
+      <a href="../../track/">Track</a>
+      <a href="../../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){const c=document.documentElement.getAttribute('data-theme');const n=c==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);localStorage.setItem('cda-theme',n);const b=document.getElementById('themeBtn');if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';}
+  document.addEventListener('DOMContentLoaded',function(){const t=localStorage.getItem('cda-theme')||'light';const b=document.getElementById('themeBtn');if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';});
+</script>
+</body>
+</html>

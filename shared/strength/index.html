@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strength &amp; Conditioning — CDA Panthers</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../../index.html" class="header-brand">
+      <img src="../../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC </span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+  <div class="breadcrumb">
+    <a href="../../index.html">Home</a> <span>›</span> Shared Programs <span>›</span> Strength &amp; Conditioning
+    <span style="margin-left:.5rem">
+      <a href="../../track/" style="font-size:.78rem;background:var(--red);color:#fff;padding:2px 8px;border-radius:4px;text-decoration:none">← Track</a>
+      <a href="../../xc/" style="font-size:.78rem;background:#2563eb;color:#fff;padding:2px 8px;border-radius:4px;text-decoration:none;margin-left:.3rem">← XC</a>
+    </span>
+  </div>
+  <div class="page-header">
+    <h1>🏋 Strength &amp; Conditioning</h1>
+    <p style="color:var(--text-sub);margin-top:.4rem">Year-round athletic development for all Panthers athletes</p>
+  </div>
+  <!-- HEAD COACH: Edit all content below this line -->
+  <div class="card">
+  <h2>Program Overview</h2>
+  <p>The CDA Panthers strength &amp; conditioning program is designed to build athletic foundation across all events.
+  All athletes participate regardless of specialization. Emphasis is on injury prevention, explosive power, and body control.</p>
+  <ul style="padding-left:1.3rem;line-height:2;font-size:.93rem;color:var(--text)">
+    <li><strong>Frequency:</strong> 2–3 sessions per week, integrated with sport training</li>
+    <li><strong>Focus:</strong> Compound movements, plyometrics, core stability</li>
+    <li><strong>Equipment:</strong> Weight room, bands, medicine balls, bodyweight</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>Weekly Template</h2>
+  <div class="week-grid">
+    <div class="day-card hard"><div class="day-type">Lift Day A</div><div class="day-name">Lower Body</div>
+    <div class="day-workout">Squat / Hinge Focus</div>
+    <div class="day-details">Squat 3×5<br>Romanian DL 3×8<br>Step-ups 3×10<br>Core circuit</div></div>
+    <div class="day-card easy"><div class="day-type">Active Recovery</div><div class="day-name">Mobility</div>
+    <div class="day-workout">Foam roll + stretch</div>
+    <div class="day-details">15–20 min routine<br>Hip flexors, calves<br>Thoracic mobility</div></div>
+    <div class="day-card hard"><div class="day-type">Lift Day B</div><div class="day-name">Upper / Core</div>
+    <div class="day-workout">Push / Pull / Core</div>
+    <div class="day-details">Bench 3×8<br>Pull-ups 3×max<br>Rows 3×10<br>Plank variations</div></div>
+    <div class="day-card easy"><div class="day-type">Optional</div><div class="day-name">Plyometrics</div>
+    <div class="day-workout">Explosive work</div>
+    <div class="day-details">Box jumps 4×5<br>Broad jumps 4×4<br>Med ball throws<br>Sprint drills</div></div>
+  </div>
+</div>
+  <!-- END HEAD COACH EDITABLE ZONE -->
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../../index.html">Home</a>
+      <a href="../../track/">Track</a>
+      <a href="../../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){
+    const c=document.documentElement.getAttribute('data-theme');
+    const n=c==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',n);
+    localStorage.setItem('cda-theme',n);
+    const b=document.getElementById('themeBtn');
+    if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    const t=localStorage.getItem('cda-theme')||'light';
+    const b=document.getElementById('themeBtn');
+    if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Year Rollover Checklist — CDA Panthers</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>(function(){ const t=localStorage.getItem('cda-theme')||'light'; document.documentElement.setAttribute('data-theme',t); })();</script>
+  
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="header-brand">
+      <img src="assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC </span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+<div class="page-header">
+  <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> Year Rollover</div>
+  <h1>📅 Year Rollover Checklist</h1>
+  <p style="color:var(--text-sub);margin-top:.4rem">Complete these steps at the start of each season transition</p>
+</div>
+
+<div class="card">
+  <h2>🌸 Spring Track Season → Summer Training</h2>
+  <ol style="font-size:.93rem;padding-left:1.4rem;line-height:2.2;color:var(--text)">
+    <li>Open Admin Tool → <strong>Passwords</strong> — update Track password for summer access</li>
+    <li>Open Admin Tool → <strong>Season</strong> — change label to "Summer 2026"</li>
+    <li>Generate &amp; commit new <code>config.js</code></li>
+    <li>Update <code>shared/summer/index.html</code> with the new summer training plan</li>
+    <li>Update <code>track/groups/distance.html</code> and other group pages with summer schedule</li>
+    <li>Archive the spring athlete plans: create a folder <code>track/athletes/archive/spring-2026/</code> and move old plans there</li>
+    <li>Update <code>track/groups/individual-workouts.html</code> to reflect active athletes</li>
+    <li>Send new summer password to returning athletes and parents</li>
+    <li>Update meet schedule references on group pages (clear old meet dates)</li>
+    <li>Review and update <code>track/parents/expectations.html</code> if policies changed</li>
+  </ol>
+</div>
+
+<div class="card">
+  <h2>☀ Summer → Fall Cross Country Season</h2>
+  <ol style="font-size:.93rem;padding-left:1.4rem;line-height:2.2;color:var(--text)">
+    <li>Update Admin Tool → <strong>Passwords</strong> — set new XC password for the fall</li>
+    <li>Update <strong>Season</strong> label to "Fall 2026"</li>
+    <li>Generate &amp; commit new <code>config.js</code></li>
+    <li>Update <code>xc/groups/boys-varsity.html</code>, <code>girls-varsity.html</code>, <code>boys-jv.html</code>, <code>girls-jv.html</code>, <code>development.html</code> with fall schedule</li>
+    <li>Update <code>shared/winter/index.html</code> with upcoming winter training plan</li>
+    <li>Add new XC athlete plans to <code>xc/athletes/</code>, update <code>xc/groups/individual-workouts.html</code></li>
+    <li>Update meet schedule on XC group pages</li>
+    <li>Send XC password to XC athletes and parents</li>
+    <li>Confirm coach assignments are current in Admin Tool → <strong>Coaches</strong></li>
+  </ol>
+</div>
+
+<div class="card">
+  <h2>❄ Fall XC → Winter / Spring Track Season</h2>
+  <ol style="font-size:.93rem;padding-left:1.4rem;line-height:2.2;color:var(--text)">
+    <li>Update password for Track (new season, new password)</li>
+    <li>Update <strong>Season</strong> label to "Spring 2027" (or appropriate year)</li>
+    <li>Generate &amp; commit new <code>config.js</code></li>
+    <li>Update <code>shared/winter/index.html</code> and <code>shared/strength/index.html</code> with current programs</li>
+    <li>Update all <code>track/groups/*.html</code> pages with spring schedule</li>
+    <li>Archive fall XC athlete plans</li>
+    <li>Review and update any <code>track/parents/*.html</code> or <code>xc/parents/*.html</code> policy changes</li>
+    <li>Update coach assignments if staff changed</li>
+    <li>Send Track password to spring roster</li>
+    <li>Verify site loads correctly and all password gates work</li>
+  </ol>
+</div>
+
+<div class="tip-box">
+  💡 <strong>Pro tip:</strong> Set a recurring calendar reminder 2 weeks before each season starts to run through this checklist.
+  The earlier you update the site, the more time athletes and parents have to review it before the season begins.
+</div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 Coeur d'Alene Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="track/">Track</a>
+      <a href="xc/">XC</a>
+      <a href="admin.html">Admin</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="js/config.js"></script>
+<script src="js/admin-helper.js"></script>
+<script>
+  (function(){ const t=localStorage.getItem('cda-theme')||'light'; document.documentElement.setAttribute('data-theme',t); })();
+  function toggleTheme(){
+    const c=document.documentElement.getAttribute('data-theme');
+    const n=c==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',n);
+    localStorage.setItem('cda-theme',n);
+    const b=document.getElementById('themeBtn');
+    if(b) b.textContent=n==='dark'?'☀ Light':'☾ Dark';
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    const t=localStorage.getItem('cda-theme')||'light';
+    const b=document.getElementById('themeBtn');
+    if(b) b.textContent=t==='dark'?'☀ Light':'☾ Dark';
+  });
+  
+</script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Summer Training — CDA Panthers</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../../index.html" class="header-brand">
+      <img src="../../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC </span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+  <div class="breadcrumb">
+    <a href="../../index.html">Home</a> <span>›</span> Shared Programs <span>›</span> Summer Training
+    <span style="margin-left:.5rem">
+      <a href="../../track/" style="font-size:.78rem;background:var(--red);color:#fff;padding:2px 8px;border-radius:4px;text-decoration:none">← Track</a>
+      <a href="../../xc/" style="font-size:.78rem;background:#2563eb;color:#fff;padding:2px 8px;border-radius:4px;text-decoration:none;margin-left:.3rem">← XC</a>
+    </span>
+  </div>
+  <div class="page-header">
+    <h1>☀ Summer Training</h1>
+    <p style="color:var(--text-sub);margin-top:.4rem">Base-building program: June through mid-August</p>
+  </div>
+  <!-- HEAD COACH: Edit all content below this line -->
+  <div class="card">
+  <h2>Summer Training Overview</h2>
+  <p>Summer is the foundation of your fall XC season and the following spring track season.
+  Consistent, aerobic base-building work now will pay dividends all year long.</p>
+  <ul style="padding-left:1.3rem;line-height:2;font-size:.93rem;color:var(--text)">
+    <li><strong>Duration:</strong> June through mid-August</li>
+    <li><strong>Primary goal:</strong> Build aerobic base — mileage and easy running</li>
+    <li><strong>Rule of thumb:</strong> 80% of runs at easy/conversational pace</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>Weekly Mileage Targets</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.75rem;margin-top:.5rem">
+    <div class="card" style="text-align:center;margin:0;padding:1rem">
+      <div style="font-size:1.6rem;font-weight:900;color:var(--red)">15–20</div>
+      <div style="font-size:.8rem;color:var(--text-sub)">Miles/week<br>Beginners</div>
+    </div>
+    <div class="card" style="text-align:center;margin:0;padding:1rem">
+      <div style="font-size:1.6rem;font-weight:900;color:var(--red)">25–35</div>
+      <div style="font-size:.8rem;color:var(--text-sub)">Miles/week<br>Intermediate</div>
+    </div>
+    <div class="card" style="text-align:center;margin:0;padding:1rem">
+      <div style="font-size:1.6rem;font-weight:900;color:var(--red)">40–50</div>
+      <div style="font-size:.8rem;color:var(--text-sub)">Miles/week<br>Varsity</div>
+    </div>
+  </div>
+</div>
+  <!-- END HEAD COACH EDITABLE ZONE -->
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../../index.html">Home</a>
+      <a href="../../track/">Track</a>
+      <a href="../../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){
+    const c=document.documentElement.getAttribute('data-theme');
+    const n=c==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',n);
+    localStorage.setItem('cda-theme',n);
+    const b=document.getElementById('themeBtn');
+    if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    const t=localStorage.getItem('cda-theme')||'light';
+    const b=document.getElementById('themeBtn');
+    if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';
+  });
+</script>
+</body>
+</html>

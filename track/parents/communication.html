@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Communication — CDA Panthers</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../../index.html" class="header-brand">
+      <img src="../../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC <span class="nav-badge nav-badge-track">T&amp;F</span></span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      <a href="../../track/">Hub</a>
+      <a href="../../track/groups/sprinters.html">Sprinters</a>
+      <a href="../../track/groups/hurdlers.html">Hurdlers</a>
+      <a href="../../track/groups/jumpers.html">Jumpers</a>
+      <a href="../../track/groups/throwers.html">Throwers</a>
+      <a href="../../track/groups/distance.html">Distance</a>
+      <a href="../../track/parents/">Parents</a>
+      <a href="../../track/documents/">Docs</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+  <div class="breadcrumb"><a href="../../index.html">Home</a> <span>›</span> <a href="../../track/">Track &amp; Field</a> <span>›</span> <a href="../../track/parents/">Parents</a> <span>›</span> Communication</div>
+  <div class="page-header"><h1>📢 Communication Guidelines</h1></div>
+  <div class="policy-section">
+    <h2>Reaching the Coaching Staff</h2>
+    <ul>
+      <li><strong>Email:</strong> The preferred method for non-urgent matters — allow 24 hours for a response</li>
+      <li><strong>Before/after practice:</strong> Brief questions are welcome; detailed conversations should be scheduled</li>
+      <li><strong>During practice:</strong> Please do not interrupt practice — coaches are focused on athlete safety</li>
+      <li><strong>Emergency:</strong> Contact the school office or 911 for any immediate emergency at a practice or meet</li>
+    </ul>
+  </div>
+  <div class="policy-section">
+    <h2>Team Communication App</h2>
+    <ul>
+      <li>The team uses a group messaging app for schedule updates and reminders</li>
+      <li>Parents and athletes should both be enrolled — ask the Head Coach for the sign-up link</li>
+      <li>Check the app and this website regularly — information is updated here first</li>
+      <li>Urgent schedule changes (weather, venue) will be sent via the app with as much notice as possible</li>
+    </ul>
+  </div>
+  <div class="policy-section">
+    <h2>Parent–Coach Meeting Protocol</h2>
+    <ul>
+      <li>We welcome parent involvement and conversation</li>
+      <li>For discussions about playing time, training decisions, or athlete performance — please request a scheduled meeting</li>
+      <li>The 24-hour rule: wait 24 hours after a competition before reaching out about competition-related concerns</li>
+      <li>All concerns are heard respectfully — we ask for the same in return</li>
+    </ul>
+  </div>
+  <div style="margin-top:1.5rem">
+    <a href="../../track/parents/" class="btn btn-outline">← Back to Parents</a>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../../index.html">Home</a>
+      <a href="../../track/">Track</a>
+      <a href="../../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){const c=document.documentElement.getAttribute('data-theme');const n=c==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);localStorage.setItem('cda-theme',n);const b=document.getElementById('themeBtn');if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';}
+  document.addEventListener('DOMContentLoaded',function(){const t=localStorage.getItem('cda-theme')||'light';const b=document.getElementById('themeBtn');if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';});
+</script>
+</body>
+</html>

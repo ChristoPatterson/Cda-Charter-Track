@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Tool — CDA Panthers</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>(function(){ const t=localStorage.getItem('cda-theme')||'light'; document.documentElement.setAttribute('data-theme',t); })();</script>
+</head>
+<body>
+
+<div id="admin-gate" class="gate-overlay" style="display:none">
+  <div class="gate-box">
+    <img src="assets/panther.png" alt="CDA Panthers" class="gate-logo" onerror="this.style.display='none'">
+    <div class="gate-school">Coeur d'Alene Charter Academy</div>
+    <h2>Coach Admin Tool</h2>
+    <p>Head Coach access only.</p>
+    <div class="gate-input-row">
+      <input type="password" id="admin-pwd-input" placeholder="Admin Password"
+             onkeydown="if(event.key==='Enter')checkAdminPwd()">
+      <button onclick="checkAdminPwd()">→</button>
+    </div>
+    <p id="admin-pwd-error" class="gate-error" style="display:none">Incorrect password.</p>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="header-brand">
+      <img src="assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Coach Admin Tool</span>
+      </div>
+    </a>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+    </div>
+  </div>
+</header>
+
+<div id="admin-content" style="display:none">
+<div class="admin-wrapper">
+  <div style="margin:1.5rem 0 1rem">
+    <h1 style="font-size:1.6rem">⚙ Head Coach Admin Tool</h1>
+    <p style="color:var(--text-sub);font-size:.9rem;margin-top:.3rem">
+      Update passwords, coach assignments, and season info.
+      Use <strong>Generate &amp; Export</strong> to get the updated config.js, then commit it to GitHub.
+    </p>
+  </div>
+
+  <div class="alert alert-warning" style="margin-bottom:1.5rem">
+    ⚠ <strong>Changes do not save automatically.</strong> You must export config.js and commit it to your GitHub repository for changes to persist. GitHub Pages updates within ~1 minute of a commit.
+  </div>
+
+  <!-- TABS -->
+  <div class="admin-tabs">
+    <button class="admin-tab active" data-tab="passwords" onclick="switchTab('passwords')">🔑 Passwords</button>
+    <button class="admin-tab" data-tab="coaches" onclick="switchTab('coaches')">👤 Coaches</button>
+    <button class="admin-tab" data-tab="season" onclick="switchTab('season')">📅 Season</button>
+    <button class="admin-tab" data-tab="export" onclick="switchTab('export')">📤 Export</button>
+  </div>
+
+  <!-- PASSWORDS PANEL -->
+  <div id="panel-passwords" class="admin-panel active">
+    <div class="card">
+      <h2>Team Passwords</h2>
+      <p style="font-size:.85rem;color:var(--text-sub);margin-bottom:1.25rem">
+        Share Track password with Track athletes/parents only. Share XC password with XC athletes/parents only.
+        These passwords are stored in plain text in config.js — appropriate for workout/schedule access.
+        For higher security, migrate to Netlify Identity.
+      </p>
+      <div class="admin-row">
+        <div class="admin-field">
+          <label>Track &amp; Field Password</label>
+          <input type="text" id="cfg-pwd-track" placeholder="Track@2026">
+        </div>
+        <div class="admin-field">
+          <label>Cross Country Password</label>
+          <input type="text" id="cfg-pwd-xc" placeholder="CC@2026">
+        </div>
+      </div>
+      <div class="admin-field">
+        <label>Admin Password (this page)</label>
+        <input type="text" id="cfg-pwd-admin" placeholder="Panther@Admin2026">
+      </div>
+    </div>
+  </div>
+
+  <!-- COACHES PANEL -->
+  <div id="panel-coaches" class="admin-panel">
+    <div class="card">
+      <h2>Track &amp; Field — Coach Assignments</h2>
+      <div class="admin-field"><label>Head Coach</label><input type="text" id="cfg-coach-head"></div>
+      <div class="admin-row">
+        <div class="admin-field"><label>Sprinters Coach</label><input type="text" id="cfg-track-sprinters"></div>
+        <div class="admin-field"><label>Hurdlers Coach</label><input type="text" id="cfg-track-hurdlers"></div>
+      </div>
+      <div class="admin-row">
+        <div class="admin-field"><label>Jumpers Coach</label><input type="text" id="cfg-track-jumpers"></div>
+        <div class="admin-field"><label>Throwers Coach</label><input type="text" id="cfg-track-throwers"></div>
+      </div>
+      <div class="admin-field"><label>Distance Coach</label><input type="text" id="cfg-track-distance"></div>
+    </div>
+    <div class="card">
+      <h2>Cross Country — Coach Assignments</h2>
+      <div class="admin-row">
+        <div class="admin-field"><label>Boys Varsity Coach</label><input type="text" id="cfg-xc-bv"></div>
+        <div class="admin-field"><label>Boys JV Coach</label><input type="text" id="cfg-xc-bjv"></div>
+      </div>
+      <div class="admin-row">
+        <div class="admin-field"><label>Girls Varsity Coach</label><input type="text" id="cfg-xc-gv"></div>
+        <div class="admin-field"><label>Girls JV Coach</label><input type="text" id="cfg-xc-gjv"></div>
+      </div>
+      <div class="admin-field"><label>Development Coach</label><input type="text" id="cfg-xc-dev"></div>
+    </div>
+    <div class="alert alert-info">
+      ℹ Return to Play and Individual Workouts are always owned by the Head Coach.
+      Shared programs (Strength, Winter, Summer) are always Head Coach territory.
+    </div>
+  </div>
+
+  <!-- SEASON PANEL -->
+  <div id="panel-season" class="admin-panel">
+    <div class="card">
+      <h2>Season Label</h2>
+      <p style="font-size:.85rem;color:var(--text-sub);margin-bottom:1rem">
+        This label appears on group pages and documents. Update each season rollover.
+      </p>
+      <div class="admin-row">
+        <div class="admin-field">
+          <label>Season Label (shown on site)</label>
+          <input type="text" id="cfg-season-label" placeholder="Spring 2026">
+        </div>
+        <div class="admin-field">
+          <label>Year</label>
+          <input type="text" id="cfg-season-year" placeholder="2026">
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Year Rollover Checklist</h2>
+      <p style="font-size:.85rem;color:var(--text-sub);margin-bottom:.75rem">Quick reference — see <a href="rollover.html">rollover.html</a> for the full checklist.</p>
+      <ul style="font-size:.88rem;padding-left:1.3rem;line-height:2;color:var(--text)">
+        <li>Update Season Label above</li>
+        <li>Change Track and XC passwords</li>
+        <li>Export &amp; commit new config.js</li>
+        <li>Update group pages with new schedules</li>
+        <li>Archive last season's athlete plans</li>
+        <li>Update meet schedules on group pages</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- EXPORT PANEL -->
+  <div id="panel-export" class="admin-panel">
+    <div class="card">
+      <h2>Generate &amp; Export config.js</h2>
+      <p style="font-size:.85rem;color:var(--text-sub);margin-bottom:1.25rem">
+        Click Generate to create an updated config.js based on your current settings,
+        then copy it and replace <code>js/config.js</code> in your GitHub repository.
+      </p>
+      <button class="btn btn-primary" onclick="generateConfig()">⚡ Generate config.js</button>
+    </div>
+    <div id="export-panel-wrapper" style="display:none">
+      <div class="card">
+        <h2>Updated config.js</h2>
+        <pre id="config-output" class="code-block"></pre>
+        <div style="display:flex;gap:.75rem;margin-top:1rem;flex-wrap:wrap">
+          <button id="copy-btn" class="btn btn-secondary" onclick="copyConfig()">Copy to Clipboard</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>📋 How to Deploy Changes</h2>
+        <ol style="font-size:.88rem;padding-left:1.3rem;line-height:2;color:var(--text)">
+          <li>Copy the generated config.js text above</li>
+          <li>Go to your GitHub repository</li>
+          <li>Navigate to <code>js/config.js</code></li>
+          <li>Click the pencil (edit) icon</li>
+          <li>Select all text and paste your new config</li>
+          <li>Click <strong>Commit changes</strong></li>
+          <li>GitHub Pages will update in ~60 seconds</li>
+        </ol>
+        <div class="alert alert-info" style="margin-top:1rem">
+          💡 <strong>Netlify Migration Note:</strong> When you move to Netlify,
+          you can replace the passwords block in config.js with environment variables
+          and use Netlify Identity for real server-side authentication.
+          The coaches, season, and school sections stay the same.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ASSISTANT COACH PERMISSIONS INFO -->
+  <div class="card" style="margin-top:2rem">
+    <h2>🛡 Editing Permissions Reference</h2>
+    <div class="admin-row">
+      <div>
+        <h3 style="color:var(--red);margin-bottom:.5rem">✅ Assistant Coaches MAY Edit</h3>
+        <ul style="font-size:.85rem;padding-left:1.2rem;line-height:2;color:var(--text)">
+          <li><code>track/groups/*.html</code></li>
+          <li><code>xc/groups/*.html</code></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="color:var(--navy);margin-bottom:.5rem">🚫 Assistant Coaches MUST NOT Edit</h3>
+        <ul style="font-size:.85rem;padding-left:1.2rem;line-height:2;color:var(--text)">
+          <li><code>index.html</code> (root)</li>
+          <li><code>track/index.html</code> or <code>xc/index.html</code></li>
+          <li><code>css/style.css</code></li>
+          <li><code>js/*</code> (any JS files)</li>
+          <li><code>shared/*</code></li>
+          <li><code>*/athletes/*</code></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+<script src="js/config.js"></script>
+<script src="js/admin-helper.js"></script>
+<script>
+  function toggleTheme(){
+    const c=document.documentElement.getAttribute('data-theme');
+    const n=c==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',n);
+    localStorage.setItem('cda-theme',n);
+    const b=document.getElementById('themeBtn');
+    if(b) b.textContent=n==='dark'?'☀ Light':'☾ Dark';
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    const t=localStorage.getItem('cda-theme')||'light';
+    const b=document.getElementById('themeBtn');
+    if(b) b.textContent=t==='dark'?'☀ Light':'☾ Dark';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Return to Play — CDA Panthers</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../../index.html" class="header-brand">
+      <img src="../../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC <span class="nav-badge nav-badge-xc">XC</span></span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      <a href="../../xc/">Hub</a>
+      <a href="../../xc/groups/boys-varsity.html">Boys Varsity</a>
+      <a href="../../xc/groups/girls-varsity.html">Girls Varsity</a>
+      <a href="../../xc/groups/boys-jv.html">Boys JV</a>
+      <a href="../../xc/groups/girls-jv.html">Girls JV</a>
+      <a href="../../xc/groups/development.html">Development</a>
+      <a href="../../xc/parents/">Parents</a>
+      <a href="../../xc/documents/">Docs</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+  <div class="breadcrumb"><a href="../../index.html">Home</a> <span>›</span> <a href="../../xc/">Cross Country</a> <span>›</span> Groups <span>›</span> Return to Play</div>
+  <div class="page-header"><h1>🩺 Return to Play</h1></div>
+  <div class="alert alert-warning">⚠ Head Coach manages this page. Medical clearance required before return.</div>
+  <div class="card"><h2>Return Protocol</h2>
+  <ol style="padding-left:1.3rem;line-height:2.2;font-size:.93rem;color:var(--text)">
+    <li><strong>Medical clearance</strong> — physician or AT sign-off required</li>
+    <li><strong>Phase 1:</strong> Walk/jog only, no intensity</li>
+    <li><strong>Phase 2:</strong> Easy running, no hills or hard efforts</li>
+    <li><strong>Phase 3:</strong> Light fartlek, 60–70% effort max</li>
+    <li><strong>Phase 4:</strong> Full reintegration with group pending coach evaluation</li>
+  </ol></div>
+  <div style="margin-top:1.5rem"><a href="../../xc/" class="btn btn-outline">← Back to Hub</a></div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../../index.html">Home</a>
+      <a href="../../track/">Track</a>
+      <a href="../../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){const c=document.documentElement.getAttribute('data-theme');const n=c==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);localStorage.setItem('cda-theme',n);const b=document.getElementById('themeBtn');if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';}
+  document.addEventListener('DOMContentLoaded',function(){const t=localStorage.getItem('cda-theme')||'light';const b=document.getElementById('themeBtn');if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';});
+</script>
+</body>
+</html>

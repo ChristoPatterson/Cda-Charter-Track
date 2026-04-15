@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documents — CDA Panthers</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../../index.html" class="header-brand">
+      <img src="../../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC <span class="nav-badge nav-badge-track">T&amp;F</span></span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      <a href="../../track/">Hub</a>
+      <a href="../../track/groups/sprinters.html">Sprinters</a>
+      <a href="../../track/groups/hurdlers.html">Hurdlers</a>
+      <a href="../../track/groups/jumpers.html">Jumpers</a>
+      <a href="../../track/groups/throwers.html">Throwers</a>
+      <a href="../../track/groups/distance.html">Distance</a>
+      <a href="../../track/parents/">Parents</a>
+      <a href="../../track/documents/">Docs</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+  <div class="breadcrumb"><a href="../../index.html">Home</a> <span>›</span> <a href="../../track/">Track &amp; Field</a> <span>›</span> Documents</div>
+  <div class="page-header">
+    <h1>📁 Documents</h1>
+    <p style="color:var(--text-sub);margin-top:.4rem">Forms, guides, and reference materials — persists year to year</p>
+  </div>
+  <div class="card">
+    <h2>Shared Resources (Both Sports)</h2>
+    <!-- HEAD COACH: Add shared documents here. Supports PDFs, images, HTML, external links.
+         Format: <li><a href="../../documents/shared/filename.pdf"><span class="doc-icon">📄</span>Document Name</a></li> -->
+    <ul class="doc-list">
+      <li><a href="#"><span class="doc-icon">📄</span>Athlete Physical Form — coming soon</a></li>
+      <li><a href="#"><span class="doc-icon">📄</span>Emergency Contact Card — coming soon</a></li>
+      <li><a href="#"><span class="doc-icon">📄</span>Parent/Athlete Handbook — coming soon</a></li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Track &amp; Field Documents</h2>
+    <!-- HEAD COACH: Add sport-specific documents here.
+         Store files in documents/track/ folder on GitHub. -->
+    <ul class="doc-list">
+      <li><a href="#"><span class="doc-icon">📄</span>Season Schedule — coming soon</a></li>
+      <li><a href="#"><span class="doc-icon">📄</span>Meet Entry Forms — coming soon</a></li>
+      <li><a href="#"><span class="doc-icon">📄</span>Team Roster — coming soon</a></li>
+    </ul>
+  </div>
+  <div class="tip-box">
+    💡 <strong>Adding Documents:</strong> Upload PDF/image/HTML files to <code>documents/track/</code>
+    on GitHub, then add a link in this page's list. Files persist year-to-year — use subfolders like
+    <code>documents/track/2026/</code> for annual organization.
+  </div>
+  <div style="margin-top:1.5rem">
+    <a href="../../track/" class="btn btn-outline">← Back to Hub</a>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../../index.html">Home</a>
+      <a href="../../track/">Track</a>
+      <a href="../../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){const c=document.documentElement.getAttribute('data-theme');const n=c==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);localStorage.setItem('cda-theme',n);const b=document.getElementById('themeBtn');if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';}
+  document.addEventListener('DOMContentLoaded',function(){const t=localStorage.getItem('cda-theme')||'light';const b=document.getElementById('themeBtn');if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';});
+</script>
+</body>
+</html>

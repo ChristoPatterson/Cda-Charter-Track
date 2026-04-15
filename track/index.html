@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track &amp; Field — CDA Panthers</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+<div id="gate" class="gate-overlay" style="display:none">
+  <div class="gate-box">
+    <img src="../assets/panther.png" alt="CDA Panthers" class="gate-logo" onerror="this.style.display='none'">
+    <div class="gate-school">Coeur d'Alene Charter Academy</div>
+    <h2>Track &amp; Field</h2>
+    <p>Enter the team password to access this section.</p>
+    <div class="gate-input-row">
+      <input type="password" id="pwdInput" placeholder="Team Password" onkeydown="if(event.key==='Enter')checkPwd()">
+      <button onclick="checkPwd()">→</button>
+    </div>
+    <p id="pwdError" class="gate-error" style="display:none">Incorrect password — try again.</p>
+  </div>
+</div>
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../index.html" class="header-brand">
+      <img src="../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC <span class="nav-badge nav-badge-track">T&amp;F</span></span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      <a href="../track/">Hub</a>
+      <a href="../track/groups/sprinters.html">Sprinters</a>
+      <a href="../track/groups/hurdlers.html">Hurdlers</a>
+      <a href="../track/groups/jumpers.html">Jumpers</a>
+      <a href="../track/groups/throwers.html">Throwers</a>
+      <a href="../track/groups/distance.html">Distance</a>
+      <a href="../track/parents/">Parents</a>
+      <a href="../track/documents/">Docs</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="hub-header">
+  <h1>🏃 Track &amp; Field</h1>
+  <p>Welcome, Panthers! Select your group or resource below.</p>
+</div>
+<div class="container">
+  <div class="hub-section-label">Training Groups</div>
+  <div class="hub-grid">
+    <a href="groups/sprinters.html" class="hub-card">
+      <div class="hub-card-icon">⚡</div>
+      <div class="hub-card-title">Sprinters</div>
+      <div class="hub-card-desc">100m, 200m, 400m events and relay</div>
+    </a>
+    <a href="groups/hurdlers.html" class="hub-card">
+      <div class="hub-card-icon">🚧</div>
+      <div class="hub-card-title">Hurdlers</div>
+      <div class="hub-card-desc">100H/110H, 300H, 400H</div>
+    </a>
+    <a href="groups/jumpers.html" class="hub-card">
+      <div class="hub-card-icon">🦅</div>
+      <div class="hub-card-title">Jumpers</div>
+      <div class="hub-card-desc">High jump, long jump, triple jump, pole vault</div>
+    </a>
+    <a href="groups/throwers.html" class="hub-card">
+      <div class="hub-card-icon">💪</div>
+      <div class="hub-card-title">Throwers</div>
+      <div class="hub-card-desc">Shot put, discus, javelin, hammer</div>
+    </a>
+    <a href="groups/distance.html" class="hub-card">
+      <div class="hub-card-icon">🌄</div>
+      <div class="hub-card-title">Distance</div>
+      <div class="hub-card-desc">800m, 1600m, 3200m, steeplechase</div>
+    </a>
+    <a href="groups/return-to-play.html" class="hub-card">
+      <div class="hub-card-icon">🩺</div>
+      <div class="hub-card-title">Return to Play</div>
+      <div class="hub-card-desc">Modified training for injured athletes</div>
+    </a>
+    <a href="groups/individual-workouts.html" class="hub-card">
+      <div class="hub-card-icon">📋</div>
+      <div class="hub-card-title">Individual Workouts</div>
+      <div class="hub-card-desc">Custom plans for individual athletes</div>
+    </a>
+  </div>
+
+  <div class="hub-section-label">Resources</div>
+  <div class="hub-grid">
+    <a href="parents/" class="hub-card">
+      <div class="hub-card-icon">👨‍👩‍👧</div>
+      <div class="hub-card-title">Parents</div>
+      <div class="hub-card-desc">Expectations, communication, meet day</div>
+    </a>
+    <a href="documents/" class="hub-card">
+      <div class="hub-card-icon">📁</div>
+      <div class="hub-card-title">Documents</div>
+      <div class="hub-card-desc">Forms, PDFs, and reference materials</div>
+    </a>
+    <a href="strength.html" class="hub-card">
+      <div class="hub-card-icon">🏋</div>
+      <div class="hub-card-title">Strength &amp; Conditioning</div>
+      <div class="hub-card-desc">Year-round strength program</div>
+    </a>
+    <a href="winter.html" class="hub-card">
+      <div class="hub-card-icon">❄</div>
+      <div class="hub-card-title">Winter Training</div>
+      <div class="hub-card-desc">Off-season winter program</div>
+    </a>
+    <a href="summer.html" class="hub-card">
+      <div class="hub-card-icon">☀</div>
+      <div class="hub-card-title">Summer Training</div>
+      <div class="hub-card-desc">Summer base-building program</div>
+    </a>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../track/">Track</a>
+      <a href="../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){
+    const c=document.documentElement.getAttribute('data-theme');
+    const n=c==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',n);
+    localStorage.setItem('cda-theme',n);
+    const b=document.getElementById('themeBtn');
+    if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    const t=localStorage.getItem('cda-theme')||'light';
+    const b=document.getElementById('themeBtn');
+    if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';
+  });
+  (function(){if(!sessionStorage.getItem('auth_track')){
+    document.getElementById('gate').style.display='flex';
+    document.getElementById('main-content').style.display='none';
+  }})();
+  function checkPwd(){
+    const pwd=document.getElementById('pwdInput').value;
+    if(typeof CONFIG!=='undefined'&&pwd===CONFIG.passwords['track']){
+      sessionStorage.setItem('auth_track','1');
+      document.getElementById('gate').style.display='none';
+      document.getElementById('main-content').style.display='block';
+    }else{
+      document.getElementById('pwdError').style.display='block';
+      document.getElementById('pwdInput').value='';
+    }
+  }
+</script>
+</body>
+</html>

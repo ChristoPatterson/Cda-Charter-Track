@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meet Day — CDA Panthers</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../../index.html" class="header-brand">
+      <img src="../../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC <span class="nav-badge nav-badge-track">T&amp;F</span></span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      <a href="../../track/">Hub</a>
+      <a href="../../track/groups/sprinters.html">Sprinters</a>
+      <a href="../../track/groups/hurdlers.html">Hurdlers</a>
+      <a href="../../track/groups/jumpers.html">Jumpers</a>
+      <a href="../../track/groups/throwers.html">Throwers</a>
+      <a href="../../track/groups/distance.html">Distance</a>
+      <a href="../../track/parents/">Parents</a>
+      <a href="../../track/documents/">Docs</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+  <div class="breadcrumb"><a href="../../index.html">Home</a> <span>›</span> <a href="../../track/">Track &amp; Field</a> <span>›</span> <a href="../../track/parents/">Parents</a> <span>›</span> Meet Day</div>
+  <div class="page-header"><h1>🏁 Meet Day Information</h1></div>
+  
+  <div class="policy-section">
+    <h2>Track Meet Schedule Flow</h2>
+    <ul>
+      <li>Arrive at the posted call time — usually 60–90 minutes before the first event</li>
+      <li>Field events typically begin before running events — check the specific meet schedule</li>
+      <li>Athletes compete in multiple events throughout the day — plan accordingly</li>
+      <li>Parents: check heat sheets (posted at the meet) to find your athlete's schedule</li>
+    </ul>
+  </div>
+  <div class="policy-section">
+    <h2>What Athletes Should Bring</h2>
+    <ul>
+      <li><strong>Uniform:</strong> Issued uniform top and bottom — no modifications</li>
+      <li><strong>Spikes or racing shoes</strong> appropriate for the event/surface</li>
+      <li><strong>Warm-ups:</strong> Team-issued or school-appropriate — for warm-up and cool-down</li>
+      <li><strong>Water and snacks:</strong> Meets can be 4–6 hours long — fuel accordingly</li>
+      <li><strong>Backpack with:</strong> extra clothes, phone (off during competition), sunscreen</li>
+      <li>Number bib and any event-specific equipment (pole, throwing implements) as assigned</li>
+    </ul>
+  </div>
+  <div class="policy-section">
+    <h2>Parent Expectations at Meets</h2>
+    <ul>
+      <li>Cheer positively for all athletes — opposing teams included</li>
+      <li>Do not coach your athlete during competition — this is the coach's role</li>
+      <li>Stay in designated spectator areas; do not enter the field of play or staging areas</li>
+      <li>Photography is encouraged — please respect athlete privacy and opposing teams</li>
+      <li>Athletes travel and return with the team unless prior written arrangements are made</li>
+    </ul>
+  </div>
+  <div style="margin-top:1.5rem">
+    <a href="../../track/parents/" class="btn btn-outline">← Back to Parents</a>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../../index.html">Home</a>
+      <a href="../../track/">Track</a>
+      <a href="../../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){const c=document.documentElement.getAttribute('data-theme');const n=c==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);localStorage.setItem('cda-theme',n);const b=document.getElementById('themeBtn');if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';}
+  document.addEventListener('DOMContentLoaded',function(){const t=localStorage.getItem('cda-theme')||'light';const b=document.getElementById('themeBtn');if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';});
+</script>
+</body>
+</html>

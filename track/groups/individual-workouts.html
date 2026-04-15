@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Individual Workouts — CDA Panthers</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../../index.html" class="header-brand">
+      <img src="../../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC <span class="nav-badge nav-badge-track">T&amp;F</span></span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      <a href="../../track/">Hub</a>
+      <a href="../../track/groups/sprinters.html">Sprinters</a>
+      <a href="../../track/groups/hurdlers.html">Hurdlers</a>
+      <a href="../../track/groups/jumpers.html">Jumpers</a>
+      <a href="../../track/groups/throwers.html">Throwers</a>
+      <a href="../../track/groups/distance.html">Distance</a>
+      <a href="../../track/parents/">Parents</a>
+      <a href="../../track/documents/">Docs</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+  <div class="breadcrumb">
+    <a href="../../index.html">Home</a> <span>›</span>
+    <a href="../../track/">Track &amp; Field</a> <span>›</span>
+    Groups <span>›</span> Individual Workouts
+  </div>
+  <div class="page-header">
+    <h1>📋 Individual Workouts</h1>
+    <p style="color:var(--text-sub);margin-top:.4rem">
+      Custom training plans for athletes with specific development needs
+    </p>
+  </div>
+  <div class="alert alert-info">
+    ℹ Individual workout plans are assigned by the Head Coach and managed in the
+    <code>track/athletes/</code> folder. If you have been assigned a plan, your link appears below.
+    Plans are generated using the team workout planning tool.
+  </div>
+  <div class="card">
+    <h2>How Individual Plans Work</h2>
+    <ul style="padding-left:1.3rem;line-height:2;font-size:.93rem;color:var(--text)">
+      <li>Plans are generated individually based on your PRs, goal times, and event</li>
+      <li>Each plan is a multi-week HTML page with daily workouts, paces, and notes</li>
+      <li>Plans include a print/PDF option for offline use</li>
+      <li>Your plan is updated as the season progresses — check back regularly</li>
+      <li>Questions about your plan? Talk to the Head Coach directly</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Active Plans</h2>
+    <!-- HEAD COACH: Add athlete plan links below as you create them.
+         Format: <li><a href="../../track/athletes/firstname_lastname_plan1.html">Firstname Lastname — Event Plan</a></li>
+         Upload the generated HTML to track/athletes/ first. -->
+    <p style="color:var(--text-sub);font-size:.9rem;font-style:italic">
+      No individual plans posted yet for this season.
+      Plans will appear here as the Head Coach generates them.
+    </p>
+    <ul class="doc-list" id="athlete-plan-list">
+      <!-- Example (uncomment and edit when plans are ready):
+      <li><a href="../../track/athletes/athlete_name_plan.html"><span class="doc-icon">📋</span>Athlete Name — 800m Training Plan</a></li>
+      -->
+    </ul>
+  </div>
+  <div style="margin-top:1.5rem">
+    <a href="../../track/" class="btn btn-outline">← Back to Hub</a>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../../index.html">Home</a>
+      <a href="../../track/">Track</a>
+      <a href="../../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){
+    const c=document.documentElement.getAttribute('data-theme');
+    const n=c==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',n);
+    localStorage.setItem('cda-theme',n);
+    const b=document.getElementById('themeBtn');
+    if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    const t=localStorage.getItem('cda-theme')||'light';
+    const b=document.getElementById('themeBtn');
+    if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';
+  });
+</script>
+</body>
+</html>

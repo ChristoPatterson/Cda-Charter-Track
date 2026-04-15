@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expectations — CDA Panthers</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../../index.html" class="header-brand">
+      <img src="../../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC <span class="nav-badge nav-badge-xc">XC</span></span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      <a href="../../xc/">Hub</a>
+      <a href="../../xc/groups/boys-varsity.html">Boys Varsity</a>
+      <a href="../../xc/groups/girls-varsity.html">Girls Varsity</a>
+      <a href="../../xc/groups/boys-jv.html">Boys JV</a>
+      <a href="../../xc/groups/girls-jv.html">Girls JV</a>
+      <a href="../../xc/groups/development.html">Development</a>
+      <a href="../../xc/parents/">Parents</a>
+      <a href="../../xc/documents/">Docs</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+  <div class="breadcrumb"><a href="../../index.html">Home</a> <span>›</span> <a href="../../xc/">Cross Country</a> <span>›</span> <a href="../../xc/parents/">Parents</a> <span>›</span> Expectations</div>
+  <div class="page-header"><h1>📜 Expectations &amp; Policies</h1></div>
+  <div class="policy-section">
+    <h2>Athlete Commitment</h2>
+    <ul>
+      <li>Athletes are expected to attend all scheduled practices unless excused in advance</li>
+      <li>Unexcused absences may result in reduced competition opportunity</li>
+      <li>Communicate with your coach <em>before</em> missing a practice — not after</li>
+      <li>Effort and attitude are as important as ability — we expect both every day</li>
+      <li>Athletes are responsible for knowing the schedule and arriving on time</li>
+    </ul>
+  </div>
+  
+    <div class="policy-section">
+      <h2>Race Requirements</h2>
+      <ul>
+        <li>Athletes must attend all scheduled races unless excused by the Head Coach in advance</li>
+        <li>Races count toward state qualifying — attendance matters at every meet</li>
+        <li>All athletes must have a current physical on file before the first practice</li>
+        <li>Academic eligibility is required per IHSAA/school standards</li>
+      </ul>
+    </div>
+  <div class="policy-section">
+    <h2>Conduct &amp; Character</h2>
+    <ul>
+      <li>Treat teammates, coaches, officials, and opposing athletes with respect at all times</li>
+      <li>Represent Coeur d'Alene Charter Academy with pride — in uniform and out</li>
+      <li>Social media posts that reflect poorly on the team or school are subject to disciplinary action</li>
+      <li>Bullying, hazing, or exclusionary behavior has zero tolerance</li>
+    </ul>
+  </div>
+  <div class="policy-section">
+    <h2>Injury &amp; Health</h2>
+    <ul>
+      <li>Report all injuries to the Head Coach immediately — do not "push through" without clearance</li>
+      <li>Athletes must follow the Return to Play protocol after any significant injury or illness</li>
+      <li>Parents: please notify the coach of any health conditions, medications, or concerns</li>
+      <li>Hydration and nutrition are your responsibility — bring water to every practice</li>
+    </ul>
+  </div>
+  <div style="margin-top:1.5rem">
+    <a href="../../xc/parents/" class="btn btn-outline">← Back to Parents</a>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../../index.html">Home</a>
+      <a href="../../track/">Track</a>
+      <a href="../../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){const c=document.documentElement.getAttribute('data-theme');const n=c==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);localStorage.setItem('cda-theme',n);const b=document.getElementById('themeBtn');if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';}
+  document.addEventListener('DOMContentLoaded',function(){const t=localStorage.getItem('cda-theme')||'light';const b=document.getElementById('themeBtn');if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';});
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Summer Training — CDA Panthers</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script>(function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../index.html" class="header-brand">
+      <img src="../assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC <span class="nav-badge nav-badge-track">T&amp;F</span></span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+      <a href="../track/">Hub</a>
+      <a href="../track/groups/sprinters.html">Sprinters</a>
+      <a href="../track/groups/hurdlers.html">Hurdlers</a>
+      <a href="../track/groups/jumpers.html">Jumpers</a>
+      <a href="../track/groups/throwers.html">Throwers</a>
+      <a href="../track/groups/distance.html">Distance</a>
+      <a href="../track/parents/">Parents</a>
+      <a href="../track/documents/">Docs</a>
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+  <div class="breadcrumb"><a href="../index.html">Home</a> <span>›</span> <a href="../track/">Track &amp; Field</a> <span>›</span> Summer Training</div>
+  <div class="page-header">
+    <h1>☀ Summer Training</h1>
+    <p style="color:var(--text-sub);margin-top:.4rem">Shared resource — available to both Track &amp; XC athletes</p>
+  </div>
+  <div class="alert alert-info">
+    ℹ This is a shared program accessible through both Track &amp; Field and Cross Country.
+    Content is managed by the Head Coach.
+  </div>
+  <!-- Content below loads from shared/summer/ — redirect or iframe not needed; -->
+  <!-- Head Coach: edit shared/summer/index.html to update this program -->
+  <div id="shared-content">
+    <p style="color:var(--text-sub);font-size:.9rem">
+      Loading shared content from <code>shared/summer/</code>…
+    </p>
+    <script>
+      // Simple redirect to shared content
+      // Both sports point to the same shared page
+      // Back button returns athlete to their sport hub
+      window.location.replace('../shared/summer/index.html?from=track');
+    </script>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 CDA Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../track/">Track</a>
+      <a href="../xc/">XC</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="../js/config.js"></script>
+<script>
+  (function(){const t=localStorage.getItem('cda-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();
+  function toggleTheme(){
+    const c=document.documentElement.getAttribute('data-theme');
+    const n=c==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',n);
+    localStorage.setItem('cda-theme',n);
+    const b=document.getElementById('themeBtn');
+    if(b)b.textContent=n==='dark'?'☀ Light':'☾ Dark';
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    const t=localStorage.getItem('cda-theme')||'light';
+    const b=document.getElementById('themeBtn');
+    if(b)b.textContent=t==='dark'?'☀ Light':'☾ Dark';
+  });
+</script>
+</body>
+</html>

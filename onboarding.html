@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coach Onboarding Guide — CDA Panthers</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>(function(){ const t=localStorage.getItem('cda-theme')||'light'; document.documentElement.setAttribute('data-theme',t); })();</script>
+  
+</head>
+<body>
+
+<div id="main-content">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="header-brand">
+      <img src="assets/panther.png" alt="Panthers" class="header-logo" onerror="this.style.display='none'">
+      <div class="header-title">
+        <span class="header-school">CDA Charter Academy</span>
+        <span class="header-program">Panthers Track &amp; XC </span>
+      </div>
+    </a>
+    <nav class="header-nav" id="headerNav">
+    </nav>
+    <div class="header-actions">
+      <button id="themeBtn" onclick="toggleTheme()" class="btn-theme">☾ Dark</button>
+      <button class="btn-hamburger" onclick="document.getElementById('headerNav').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="container section">
+<div class="page-header">
+  <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> Coach Onboarding</div>
+  <h1>🐾 Coach Onboarding Guide</h1>
+  <p style="color:var(--text-sub);margin-top:.4rem">CDA Panthers Track &amp; XC Website — One-Page Reference</p>
+</div>
+
+<div class="card">
+  <h2>Welcome to the Team Website</h2>
+  <p>This site is hosted on <strong>GitHub Pages</strong> — it's completely free, requires no server, and updates within about 60 seconds after any change. Here's everything you need to know to use it effectively.</p>
+</div>
+
+<div class="checklist-section">
+  <h2>🔑 Accessing the Site</h2>
+  <ul style="font-size:.93rem;padding-left:1.4rem;line-height:2;color:var(--text)">
+    <li><strong>Public landing page</strong> — anyone can see it at your GitHub Pages URL</li>
+    <li><strong>Track &amp; Field section</strong> — password: given to you by the Head Coach (in config.js)</li>
+    <li><strong>Cross Country section</strong> — separate password, same principle</li>
+    <li><strong>Admin Tool</strong> — Head Coach only, accessed via <code>admin.html</code></li>
+    <li>Passwords are remembered for your browser session — athletes won't need to re-enter every visit</li>
+  </ul>
+</div>
+
+<div class="checklist-section">
+  <h2>✏️ What Assistant Coaches Can Edit</h2>
+  <div class="tip-box">Assistant coaches are authorized to edit <strong>group pages only</strong>: <code>track/groups/*.html</code> and <code>xc/groups/*.html</code>. Everything else is Head Coach territory.</div>
+  <ol style="font-size:.93rem;padding-left:1.4rem;line-height:2;color:var(--text)">
+    <li>Go to your GitHub repository (your Head Coach will share the link)</li>
+    <li>Navigate to <code>track/groups/</code> or <code>xc/groups/</code></li>
+    <li>Click the group page you want to edit (e.g. <code>sprinters.html</code>)</li>
+    <li>Click the pencil ✏ icon (Edit this file)</li>
+    <li>Find the section marked <code>&lt;!-- ASSISTANT COACHES: Edit inside this zone --&gt;</code></li>
+    <li>Make your changes — workouts, notes, schedules</li>
+    <li>Scroll down, write a short commit message ("update sprinters week 3"), click <strong>Commit changes</strong></li>
+    <li>Site updates within ~60 seconds</li>
+  </ol>
+</div>
+
+<div class="checklist-section">
+  <h2>🏃 Adding an Athlete Workout Plan</h2>
+  <ol style="font-size:.93rem;padding-left:1.4rem;line-height:2;color:var(--text)">
+    <li>Generate the athlete's plan using the workout planning tool</li>
+    <li>Save the generated HTML file (e.g. <code>firstname_lastname_plan1.html</code>)</li>
+    <li>Upload it to <code>track/athletes/</code> or <code>xc/athletes/</code> in GitHub</li>
+    <li>Open <code>track/groups/individual-workouts.html</code> and add a link to the new file</li>
+    <li>Commit both changes</li>
+    <li>The athlete accesses their plan via the Individual Workouts page after logging in</li>
+  </ol>
+  <div class="tip-box">📁 See <code>track/athletes/template.html</code> for a blank athlete plan template. Generated plans from the workout tool can be dropped in directly without modification.</div>
+</div>
+
+<div class="checklist-section">
+  <h2>🔒 Changing Passwords</h2>
+  <ol style="font-size:.93rem;padding-left:1.4rem;line-height:2;color:var(--text)">
+    <li>Go to <code>admin.html</code> and log in with the admin password</li>
+    <li>Click the <strong>Passwords</strong> tab</li>
+    <li>Update Track, XC, or Admin passwords</li>
+    <li>Click <strong>Export</strong> tab → <strong>Generate config.js</strong></li>
+    <li>Copy the output and paste it into <code>js/config.js</code> on GitHub</li>
+    <li>Commit — done. New passwords take effect immediately</li>
+  </ol>
+</div>
+
+<div class="checklist-section">
+  <h2>📁 Site Structure Quick Reference</h2>
+  <pre style="background:var(--navy-dark);color:#e2e8f0;padding:1.25rem;border-radius:10px;
+       font-size:.78rem;overflow-x:auto;line-height:1.8">site-root/
+├── index.html           ← Public landing (Head Coach only)
+├── admin.html           ← Head Coach admin tool
+├── css/style.css        ← All styles (Head Coach only)
+├── js/config.js         ← Passwords &amp; config (Head Coach only)
+├── assets/panther.png   ← School logo
+├── shared/              ← Strength, Winter, Summer programs (Head Coach)
+├── track/
+│   ├── index.html       ← Password gate + hub (Head Coach only)
+│   ├── groups/          ← ✅ Assistant coaches edit here
+│   ├── athletes/        ← Individual plans (Head Coach)
+│   ├── parents/         ← Parent info (Head Coach)
+│   └── documents/       ← Docs index (Head Coach)
+└── xc/
+    ├── index.html       ← Password gate + hub (Head Coach only)
+    ├── groups/          ← ✅ Assistant coaches edit here
+    ├── athletes/        ← Individual plans (Head Coach)
+    ├── parents/         ← Parent info (Head Coach)
+    └── documents/       ← Docs index (Head Coach)</pre>
+</div>
+
+<div class="checklist-section">
+  <h2>🆘 Getting Help</h2>
+  <ul style="font-size:.93rem;padding-left:1.4rem;line-height:2;color:var(--text)">
+    <li>Lost your GitHub password? Use GitHub's account recovery</li>
+    <li>Site not updating? Wait 60–90 seconds; check GitHub Actions tab for errors</li>
+    <li>Locked out of admin? Check <code>js/config.js</code> directly on GitHub for the admin password</li>
+    <li>Want to migrate to Netlify? Search for "NETLIFY MIGRATION" comments in the codebase for all the spots that need updating</li>
+  </ul>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 Coeur d'Alene Charter Academy Panthers</span>
+    <span class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="track/">Track</a>
+      <a href="xc/">XC</a>
+      <a href="admin.html">Admin</a>
+    </span>
+  </div>
+</footer>
+</div>
+<script src="js/config.js"></script>
+<script src="js/admin-helper.js"></script>
+<script>
+  (function(){ const t=localStorage.getItem('cda-theme')||'light'; document.documentElement.setAttribute('data-theme',t); })();
+  function toggleTheme(){
+    const c=document.documentElement.getAttribute('data-theme');
+    const n=c==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',n);
+    localStorage.setItem('cda-theme',n);
+    const b=document.getElementById('themeBtn');
+    if(b) b.textContent=n==='dark'?'☀ Light':'☾ Dark';
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    const t=localStorage.getItem('cda-theme')||'light';
+    const b=document.getElementById('themeBtn');
+    if(b) b.textContent=t==='dark'?'☀ Light':'☾ Dark';
+  });
+  
+</script>
+</body>
+</html>
